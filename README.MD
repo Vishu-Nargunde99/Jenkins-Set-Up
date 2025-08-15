@@ -101,4 +101,23 @@ Give the parameters
 
 ![project screenshot](/Images/jenkins%206.PNG)
 
+## Step 4 : Configure Jenkins User
+Now we have add jenkins user to sudoser file to give all super user permission.
+First we have to give user permission on sudoers file for that you have to use below cmd 
+```
+sudo chmod 744 /etc/sudoers
+```
+use below cmd to open sudoers
+```
+sudo vim /etc/sudoers
+```
+Insert The below line in under user privilege specifications 
+```
+jenkins ALL:(ALL:ALL) NOPASSWD:ALL
+```
+then Save the file 
+```
+esc+:wq
+```
 Congraulation! your jenkins set-up is done.
+
