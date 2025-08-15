@@ -1,5 +1,13 @@
 # Set-Up Jenkins Server On Ec2
 
+## Introduction
+This guide provides step-by-step instructions for setting up a Jenkins server to automate builds, testing, and deployment workflows. Jenkins is an open-source automation server that enables developers and DevOps teams to implement Continuous Integration (CI) and Continuous Deployment (CD) pipelines.
+Whether you are a beginner exploring CI/CD or an experienced engineer setting up a production pipeline, this guide helps you get Jenkins running quickly and efficiently.
+
+### What is Jenkins?
+Jenkins is an open-source automation server that helps developers and DevOps teams automate the process of building, testing, and deploying software. It is widely used for implementing Continuous Integration (CI) and Continuous Deployment (CD), ensuring that code changes are quickly integrated, tested, and delivered to production. Jenkins works by connecting to version control systems like Git, GitHub, GitLab, or Bitbucket, detecting code changes through webhooks or scheduled jobs, and then executing predefined steps such as compiling code, running tests, and deploying applications
+
+
 ## Step 1 : Lunch Instance 
 
 Create one instnace with below parameter
